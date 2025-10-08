@@ -1,0 +1,11 @@
+Model Information:
+* title:	Indomie
+* source:	https://sketchfab.com/3d-models/indomie-a268989869814587add9bce658d79ea6
+* author:	Cool 3D Model (https://sketchfab.com/animation031)
+
+Model License:
+* license type:	CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
+* requirements:	Author must be credited. Modified versions must have the same license. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Indomie" (https://sketchfab.com/3d-models/indomie-a268989869814587add9bce658d79ea6) by Cool 3D Model (https://sketchfab.com/animation031) licensed under CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
